@@ -23,7 +23,7 @@ else export EDITOR='nvim'
 fi
 
 
-PS1='[%n@%F{red}%m%f %F{magenta}%1~%f] $(git rev-parse --abbrev-ref HEAD 2>/dev/null | sed "s/.*/(&) /" | tr -d "\n")' 
+PS1='%n@%m%f %F{magenta}%1~%f $(git rev-parse --abbrev-ref HEAD 2>/dev/null | sed "s/.*/(&) /" | tr -d "\n")' 
 
 # eval "$(starship init zsh)"
 
@@ -32,7 +32,7 @@ eval "$(fzf --zsh)"
 export EDITOR="nvim"
 export MANPAGER="nvim +Man!"
 export XDG_CONFIG_HOME="$HOME/.config"
-export FIREFOX_DIR="$HOME/.config/mozilla/firefox/2ve6nf3j.default-release"
+export FIREFOX_DIR="$HOME/Library/Application Support/Firefox/Profiles/rcjnry7n.default-release"
 
 alias ls="ls"
 alias ll='ls -lah'
@@ -44,7 +44,7 @@ alias of="onefetch"
 alias lg="lazygit"
 # alias open="xdg-open"
 alias ta=tmux_on
-alias cd=z
+# alias cd=z
 alias v=nvim
 alias python=python3
 # alias cat=bat
@@ -118,3 +118,12 @@ export PATH="$DOOMDIR:$PATH"
 
 # export PATH="$PATH:$(brew --prefix)/opt/llvm/bin"
 # export PATH="/opt/homebrew/opt/curl/bin:$PATH"
+
+
+# BEGIN opam configuration
+# This is useful if you're using opam as it adds:
+#   - the correct directories to the PATH
+#   - auto-completion for the opam binary
+# This section can be safely removed at any time if needed.
+[[ ! -r '/Users/nk/.opam/opam-init/init.zsh' ]] || source '/Users/nk/.opam/opam-init/init.zsh' > /dev/null 2> /dev/null; true
+# END opam configuration
